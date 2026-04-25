@@ -1,0 +1,70 @@
+
+<!doctype html>
+<html class="no-js" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Swipe away preference pane on mobile</title>
+    <script src="http://code.jquery.com/jquery-1.12.0.min.js"></script>
+    <link href="application.css" media="screen" rel="stylesheet" type="text/css">
+  </head>
+  <body>
+
+    <header>
+      <button class="prefs-toggle" aria-label="Open preferences">&#9776; Preferences</button>
+      <span class="title">My App</span>
+    </header>
+
+    <aside class="preference-pane" aria-label="Preferences">
+      <div class="preference-pane-header">
+        <h2>Preferences</h2>
+        <button class="prefs-close" aria-label="Close preferences">&times;</button>
+      </div>
+      <div class="preference-pane-body">
+        <label>
+          <span>Dark mode</span>
+          <input type="checkbox">
+        </label>
+        <label>
+          <span>Notifications</span>
+          <input type="checkbox" checked>
+        </label>
+        <label>
+          <span>Font size</span>
+          <select>
+            <option>Small</option>
+            <option selected>Medium</option>
+            <option>Large</option>
+          </select>
+        </label>
+        <label>
+          <span>Language</span>
+          <select>
+            <option selected>English</option>
+            <option>French</option>
+            <option>Spanish</option>
+          </select>
+        </label>
+        <label>
+          <span>Auto-save</span>
+          <input type="checkbox" checked>
+        </label>
+      </div>
+      <p class="swipe-hint">Swipe right to close</p>
+    </aside>
+
+    <div class="overlay"></div>
+
+    <main>
+      <div class="content">
+        <h1>Swipe away preference pane on mobile</h1>
+        <p>Tap the <strong>&#9776; Preferences</strong> button in the header to open the preference pane. On mobile, swipe right on the pane to close it.</p>
+        <p>The preference pane slides in from the left. On touch devices you can drag it to the right and, if you swipe far enough, it will dismiss. Otherwise it snaps back into place.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.</p>
+        <p>Maecenas faucibus mollis interdum. Donec ullamcorper nulla non metus auctor fringilla. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.</p>
+      </div>
+    </main>
+
+    <script src="application.js"></script>
+  </body>
+</html>
