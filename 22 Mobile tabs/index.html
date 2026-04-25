@@ -1,0 +1,61 @@
+
+<!doctype html>
+<html class="no-js" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="http://code.jquery.com/jquery-1.12.0.min.js"></script>
+    <link href="application.css" media="screen" rel="stylesheet" type="text/css">
+  </head>
+  <body>
+    <h1>Mobile Tabs</h1>
+    <p>On mobile, the archived tab shows an archive icon and the blacklist tab shows a black circle.</p>
+
+    <div class="tabs">
+      <ul class="tab-nav">
+        <li class="tab-item active" data-tab="jobs">
+          <span class="tab-label">Jobs</span>
+        </li>
+        <li class="tab-item" data-tab="archived">
+          <svg class="tab-icon archived-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="21 8 21 21 3 21 3 8"></polyline>
+            <rect x="1" y="3" width="22" height="5"></rect>
+            <line x1="10" y1="12" x2="14" y2="12"></line>
+          </svg>
+          <span class="tab-label">Archived</span>
+        </li>
+        <li class="tab-item" data-tab="blacklist">
+          <span class="tab-icon blacklist-icon"></span>
+          <span class="tab-label">Blacklist</span>
+        </li>
+      </ul>
+
+      <div class="tab-content active" id="tab-jobs">
+        <h2>Jobs</h2>
+        <ul>
+          <li>Frontend Developer - Acme Corp</li>
+          <li>Backend Engineer - Initech</li>
+          <li>Full Stack Developer - Globex</li>
+        </ul>
+      </div>
+
+      <div class="tab-content" id="tab-archived">
+        <h2>Archived</h2>
+        <ul>
+          <li>Designer - OldCo (archived)</li>
+          <li>DevOps - PastCorp (archived)</li>
+        </ul>
+      </div>
+
+      <div class="tab-content" id="tab-blacklist">
+        <h2>Blacklist</h2>
+        <ul>
+          <li>Spammy Recruiter Inc</li>
+          <li>Sketchy Startup LLC</li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="application.js"></script>
+  </body>
+</html>
